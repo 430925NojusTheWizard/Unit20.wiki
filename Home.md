@@ -37,6 +37,10 @@ updating solutions to faults
 
 The type of access controls are: Mandatory Access control (MAC), Role-based Access Control (RBAC), Discretionary Access Control (DAC).
 
+Why is access control important? Access control is important because it is a valuable security technique that can be used to regulate who or what can view or use any given resource. Without proper access control you could leave your staff and your business wide open to problems such as data loss, theft or breach of privacy and data protection laws.
+
+I believe it to be crutial as in my opinion without it you are putting yourself in easily avoidable danger as according to the statistics, 43% of cyber attacks target small businesses, and 60% of small companies go out of business within six months of a cyber attack. and 47% of small business owners have no understanding of how to protect their companies from cyber attacks.
+
 ---
 
 **Antivirus** software detects and prevent malicious software and viruses on your computer, it is your responsibility to ensure the software is configured and updated.​
@@ -44,6 +48,10 @@ The type of access controls are: Mandatory Access control (MAC), Role-based Acce
 Make sure your antivirus software is set to automatically scan all new files, such as those downloaded from the internet, external hard drive, SD card, or other type of removable media.​
 
 Make sure your antivirus software is set to receive updates automatically.​
+
+Why is antivirus important? Antivirus software is designed to detect, prevent and take action against malicious software in your computer, including viruses. Even if you're smart with how you use your computer to avoid coming into contact with a virus, antivirus software is an essential part of a good security strategy.
+
+I believe it is important to have antivirus software as it is a very effective way of protecting your computer from viruses and malware, and it is very easy to use, as it can be set to automatically scan your computer for viruses and malware, and it can be set to automatically update itself, so you don't have to worry about it, in 2020 alone there were 5.4 billion malware attacks, and 350,000 new malware samples are produced every day, so it is very important to have antivirus software to protect your computer from these threats.
 
 ---
 
@@ -57,13 +65,22 @@ A **Firewall** is a **network security device that monitors and filters incoming
 
 4. Keep track of authorized users.​
 
+Why is a firewall important? A firewall is an essential part of your business' security system. Without it, your network is open to threats. A firewall keeps destructive and disruptive forces out, and controls the incoming and outgoing network traffic based on security parameters that you can control and refine.
+
+I believe it is important to have a firewall as it is a very effective way of protecting your computer from viruses and malware, and it is very easy to use, as it can be set to automatically scan your computer for viruses and malware, and it can be set to automatically update itself, so you don't have to worry about it, meaning you can install and forget about it while it passively protects your computer from viruses and malware, in 2021 the amount of threats that could've been avoided with a firewall was 5,258,491, and the amount of threats that were blocked by a firewall was 1,197,744, so it is very important to have a firewall to protect your computer from these threats, as only 22.7% of computers have a firewall installed.
+
 ---
 
 A **security policy** (also called an information security policy or IT security policy) is **a document that spells out the rules, expectations, and overall approach that an organization uses to maintain the confidentiality, integrity, and availability of its data​**
 
+Why is a security policy important? A security policy is important because it lets your employees know what's expected of them when it comes to handling sensitive data. It also helps your business avoid costly data breaches that can cause irreparable 
+damage to your reputation.
+
+In my opinion security policies are a common sense to have as it not only protects the company, the clients but also the employees themselves, if it was not implemented then the company would have no ground to build trust on, the employees would not know how to handle data and the clients would be at a huge risk of data breaches, which could lead to identity theft, and the company would be at risk of losing clients and being sued.
+
 ---
 
-
+**Software licensing** **governs how your business can use the software it buys or uses.** Software has a licence agreement which explains what you can and can't do with it.
 
 
 • drive management:
@@ -71,6 +88,17 @@ A **security policy** (also called an information security policy or IT security
     o imaging
 
     o drive mapping
+
+Disk imaging is the process of creating a byte-by-byte archive of a hard drive, producing a compressed file of your drive—much like a . zip file although typically saved as an ISO file—and storing it on another drive.
+
+Why is disk imaging important? Disk imaging is important because it allows you to restore your computer to the exact state it was in when the image was taken. This means that you can restore your computer to a previous state without losing any data, creating a backup of your entire system.
+
+I believe that drive imaging is important as it is a very effective way of backing up your computer, as it creates a backup of your entire system, meaning that if your computer was to crash, you could restore it to a previous state without losing any data, in 2022 there was a 20% increase in ransomware attacks, and 93% of companies that lost their data for 10 days or more due to a disaster filed for bankruptcy within one year of the disaster, so it is very important to have a backup of your computer to protect your data from these threats.
+
+---
+
+A mapped drive is a shortcut to a drive that's located on a different computer. The shortcut on your computer looks like a local hard drive (like the C drive) with its own letter assigned to it and it opens as if it were, but all the files in the mapped drive are actually physically stored on another computer.
+
 
 • network management, protocol and IP (internet protocol) address management.
 
@@ -112,6 +140,7 @@ Wales and Northern Ireland, e.g. copyright, data protection.
 
     o bring your own device (BYOD).
 
+
 • Tools that a system manger can use to support the day-to-day running of the system:
 
     o performance monitoring and management tools
@@ -123,6 +152,22 @@ Wales and Northern Ireland, e.g. copyright, data protection.
     o asset management, including software licenses
 
     o remote desktop access and control.
+
+Why use these tools specifically? well thats because they are the most effective tools for the job, for example, performance monitoring and management tools are used to monitor the performance of the system, and if the system is performing poorly, the system manager can use these tools to identify the cause of the problem and fix it, and remote desktop access and control tools are used to remotely access and control a computer, which is useful for system managers as they can use these tools to remotely access and control a computer to fix a problem without having to physically go to the computer, which saves time and money.
+
+VNC software (Radmin, real, mocha, remote desktop)​
+
+I believe the best choice to be Radmin, as it is the most secure and reliable remote desktop software, and it is also very easy to use, and it is also very fast, and it also has a lot of features, such as file transfer, text and voice chat, and remote screen sharing, and it also has a lot of security features, such as 256-bit AES encryption, making this in my opinion the best choice for remote desktop software.
+
+Network monitoring software (monitor traffic, IP address management, back-up – restore, network mapping, security)​
+
+Fault log database and report forms.​
+
+Windows trouble-shooter (restoro, system mechanic – fix damaged registry’s, dll, defrag, chk/scandisk, removing viruses) ​
+
+I believe the best choice to be restoro, as it is the most reliable and effective software for fixing damaged registry's, dll, defrag, chk/scandisk, and removing viruses, and it is also very easy to use, and it is also very fast, and it also has a lot of features, such as file transfer, text and voice chat, and remote screen sharing, and it also has a lot of security features, such as 256-bit AES encryption, making this in my opinion the best choice.
+
+DISM, SFC
 
 ## The systems used to manage user support requests:
 • support request reporting systems, e.g. telephone helpdesk and web-based
@@ -137,9 +182,6 @@ escalation of unresolved issues
 and hardware, scheduling of resources (time of day/week when most problems occur),
 staffing issues.
 
-**Sourced by: "Pearson
-BTEC Level 3 National
-Extended Diploma in
-Computing"**
+**Sourced by: "Pearson BTEC Level 3 National Extended Diploma in Computing"**
+**Sourced by: Shaun Strachan's PowerPoint**
 
-# M1 Justify the use of activities and tools to manage and support an IT system.
