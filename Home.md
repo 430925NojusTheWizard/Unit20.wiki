@@ -39,7 +39,7 @@ The type of access controls are: Mandatory Access control (MAC), Role-based Acce
 
 Why is access control important? Access control is important because it is a valuable security technique that can be used to regulate who or what can view or use any given resource. Without proper access control you could leave your staff and your business wide open to problems such as data loss, theft or breach of privacy and data protection laws.
 
-I believe it to be crutial as in my opinion without it you are putting yourself in easily avoidable danger as according to the statistics, 43% of cyber attacks target small businesses, and 60% of small companies go out of business within six months of a cyber attack. and 47% of small business owners have no understanding of how to protect their companies from cyber attacks.
+I believe it to be crucial as in my opinion without it you are putting yourself in easily avoidable danger as according to the statistics, 43% of cyber attacks target small businesses, and 60% of small companies go out of business within six months of a cyber attack. and 47% of small business owners have no understanding of how to protect their companies from cyber attacks.
 
 ---
 
