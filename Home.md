@@ -33,54 +33,53 @@ updating solutions to faults
 
     o license management
 
-**Access control** refers to **security features that control who can access resources in the operating system.** Applications call access control functions to set who can access specific resources or control access to resources provided by the application.
+**Access control** encompasses pivotal security features designed to govern resource access within an operating system. Applications leverage access control functions to delineate the entities permitted to access specific resources or to regulate access to resources inherent to the application.
 
-The type of access controls are: Mandatory Access control (MAC), Role-based Access Control (RBAC), Discretionary Access Control (DAC).
+There are distinct classifications of access controls, notably Mandatory Access Control (MAC), Role-based Access Control (RBAC), and Discretionary Access Control (DAC).
 
-Why is access control important? Access control is important because it is a valuable security technique that can be used to regulate who or what can view or use any given resource. Without proper access control you could leave your staff and your business wide open to problems such as data loss, theft or breach of privacy and data protection laws.
+The significance of access control is underscored by its role as a paramount security technique. It serves as a regulatory mechanism determining who or what can interact with a given resource. In the absence of robust access control measures, an organization exposes itself to potential vulnerabilities, including data loss, theft, and breaches of privacy and data protection laws.
 
-I believe it to be crucial as in my opinion without it you are putting yourself in easily avoidable danger as according to the statistics, 43% of cyber attacks target small businesses, and 60% of small companies go out of business within six months of a cyber attack. and 47% of small business owners have no understanding of how to protect their companies from cyber attacks.
+This imperative is underscored by the compelling statistics: 43% of cyber attacks are directed at small businesses, and a staggering 60% of such enterprises face closure within six months of a cyber attack. Alarmingly, 47% of small business proprietors lack a comprehensive understanding of how to safeguard their companies against cyber threats.
 
----
-
-**Antivirus** software detects and prevent malicious software and viruses on your computer, it is your responsibility to ensure the software is configured and updated.​
-
-Make sure your antivirus software is set to automatically scan all new files, such as those downloaded from the internet, external hard drive, SD card, or other type of removable media.​
-
-Make sure your antivirus software is set to receive updates automatically.​
-
-Why is antivirus important? Antivirus software is designed to detect, prevent and take action against malicious software in your computer, including viruses. Even if you're smart with how you use your computer to avoid coming into contact with a virus, antivirus software is an essential part of a good security strategy.
-
-I believe it is important to have antivirus software as it is a very effective way of protecting your computer from viruses and malware, and it is very easy to use, as it can be set to automatically scan your computer for viruses and malware, and it can be set to automatically update itself, so you don't have to worry about it, in 2020 alone there were 5.4 billion malware attacks, and 350,000 new malware samples are produced every day, so it is very important to have antivirus software to protect your computer from these threats.
+In summary, the implementation of rigorous access control is not merely advisable but rather a critical imperative in fortifying organizational resilience against the escalating landscape of cyber threats.
 
 ---
 
-A **Firewall** is a **network security device that monitors and filters incoming and outgoing network traffic based on an organization's previously established security policies.​**
+**Antivirus** software plays a critical role in identifying and thwarting malicious software and viruses on computer systems. Configuring and regularly updating this software is incumbent upon users to ensure its optimal functionality.
 
-1. Most organisations initially block all access by default.​
+It is imperative to set your antivirus software to conduct automatic scans on all new files, including those sourced from the internet, external hard drives, SD cards, or other removable media. Equally vital is configuring the software to receive updates automatically, enhancing its capacity to counter evolving threats.
 
-2. Regularly audit firewall rules and policies.​
+The significance of antivirus software lies in its ability to detect, prevent, and take decisive action against malicious software, including viruses, present on your computer. Even for users exercising prudence in their computing practices to avoid viral encounters, antivirus software remains an indispensable component of a robust security strategy.
 
-3. Keep the firewall up-to-date.​
-
-4. Keep track of authorized users.​
-
-Why is a firewall important? A firewall is an essential part of your business' security system. Without it, your network is open to threats. A firewall keeps destructive and disruptive forces out, and controls the incoming and outgoing network traffic based on security parameters that you can control and refine.
-
-I believe it is important to have a firewall as it is a very effective way of protecting your computer from viruses and malware, and it is very easy to use, as it can be set to automatically scan your computer for viruses and malware, and it can be set to automatically update itself, so you don't have to worry about it, meaning you can install and forget about it while it passively protects your computer from viruses and malware, in 2021 the amount of threats that could've been avoided with a firewall was 5,258,491, and the amount of threats that were blocked by a firewall was 1,197,744, so it is very important to have a firewall to protect your computer from these threats, as only 22.7% of computers have a firewall installed.
+The assertion of its importance is underscored by its efficacy in safeguarding computers against the burgeoning landscape of viruses and malware. Its user-friendly features, such as automated scans and updates, contribute to seamless protection. Notably, the statistics from 2020 alone underscore the pervasive threat, with 5.4 billion malware attacks recorded, and a staggering 350,000 new malware samples emerging daily. In light of these stark figures, having antivirus software becomes paramount to shield your computer from the relentless onslaught of cyber threats.
 
 ---
 
-A **security policy** (also called an information security policy or IT security policy) is **a document that spells out the rules, expectations, and overall approach that an organization uses to maintain the confidentiality, integrity, and availability of its data​**
+A **Firewall** stands as a pivotal network security device, diligently monitoring and filtering incoming and outgoing network traffic in adherence to pre-established security policies within an organization.
 
-Why is a security policy important? A security policy is important because it lets your employees know what's expected of them when it comes to handling sensitive data. It also helps your business avoid costly data breaches that can cause irreparable 
-damage to your reputation.
+1. Establishing a proactive security posture, most organizations adopt an initial default stance of blocking all access.
 
-In my opinion security policies are a common sense to have as it not only protects the company, the clients but also the employees themselves, if it was not implemented then the company would have no ground to build trust on, the employees would not know how to handle data and the clients would be at a huge risk of data breaches, which could lead to identity theft, and the company would be at risk of losing clients and being sued.
+2. Regularly scrutinizing and auditing firewall rules and policies ensures ongoing alignment with security objectives.
+
+3. Maintaining the firewall's currency through regular updates is paramount to fortify its resilience against emerging threats.
+
+4. Rigorously keeping track of authorized users enhances the precision and efficacy of firewall controls.
+
+The significance of a firewall is underscored by its indispensable role within a business's security framework. In its absence, a network becomes susceptible to a myriad of threats. A firewall serves as a robust deterrent, preventing destructive and disruptive forces from infiltrating while affording granular control over incoming and outgoing network traffic based on configurable security parameters.
+
+The importance of incorporating a firewall into your cybersecurity strategy is not only rooted in its efficacy in combating viruses and malware but also in its user-friendly attributes. Its capacity to automate scans for viruses and malware, coupled with seamless self-updates, allows users to install and entrust the firewall to passively protect their computers. Noteworthy are the statistics from 2021, revealing that 5,258,491 potential threats could have been averted with a firewall, and an additional 1,197,744 threats were actively blocked by this security measure. This underscores the critical need for widespread adoption, especially considering that only 22.7% of computers currently boast firewall installations.
 
 ---
 
-**Software licensing** **governs how your business can use the software it buys or uses.** Software has a licence agreement which explains what you can and can't do with it.
+A **security policy** (also called an information security policy or IT security policy) is a comprehensive document articulating the rules, expectations, and overarching approach an organization employs to uphold the confidentiality, integrity, and availability of its data.
+
+The importance of a security policy resides in its capacity to delineate clear guidelines for employees in managing sensitive data. It serves as a foundational framework to mitigate the risk of costly data breaches that could inflict irreparable harm to an organization's reputation.
+
+From my perspective, implementing security policies is not merely a matter of prudence; it embodies a fundamental aspect of organizational responsibility. Such policies safeguard not only the company but also its clients and employees. The implementation of these policies becomes a cornerstone for building trust, providing employees with the necessary guidance in data handling, and shielding clients from the perils of data breaches, including the consequential risks of identity theft. Without these policies in place, the organization would grapple with a lack of standardized procedures, exposing both employees and clients to potential risks. This, in turn, could lead to severe repercussions such as loss of clientele and legal challenges for the company.
+---
+
+
+**Software licensing** is the regulatory framework that dictates how businesses can utilize the software they acquire or employ. Each software is accompanied by a license agreement, elucidating the permissible and prohibited actions associated with its usage. This agreement serves as a contractual guide outlining the terms and conditions, delineating the boundaries within which the software can be utilized by the business. Understanding and adhering to these licensing terms is crucial to ensuring legal compliance and responsible use of the software within the organizational context.
 
 
 • drive management:
@@ -89,98 +88,122 @@ In my opinion security policies are a common sense to have as it not only protec
 
     o drive mapping
 
-Disk imaging is the process of creating a byte-by-byte archive of a hard drive, producing a compressed file of your drive—much like a . zip file although typically saved as an ISO file—and storing it on another drive.
 
-Why is disk imaging important? Disk imaging is important because it allows you to restore your computer to the exact state it was in when the image was taken. This means that you can restore your computer to a previous state without losing any data, creating a backup of your entire system.
+**Disk imaging** is the meticulous process of generating a byte-by-byte archive of a hard drive, resulting in a compressed file—akin to a .zip file, though typically preserved as an ISO file—and subsequently storing it on an alternative drive.
 
-I believe that drive imaging is important as it is a very effective way of backing up your computer, as it creates a backup of your entire system, meaning that if your computer was to crash, you could restore it to a previous state without losing any data, in 2022 there was a 20% increase in ransomware attacks, and 93% of companies that lost their data for 10 days or more due to a disaster filed for bankruptcy within one year of the disaster, so it is very important to have a backup of your computer to protect your data from these threats.
+The significance of disk imaging lies in its capacity to facilitate the complete restoration of a computer to a specific state captured during the imaging process. This restorative capability ensures that users can revert their computer to a prior state without any data loss, essentially creating a comprehensive backup of the entire system.
+
+From my perspective, embracing drive imaging is imperative due to its exceptional efficacy in safeguarding computer systems. By generating a comprehensive backup of the entire system, users can recover their computer to a previous state in the event of a crash, preserving data integrity. The statistics from 2022 underscore the escalating threat landscape, with a notable 20% increase in ransomware attacks. Equally alarming is the fact that 93% of companies experiencing data loss for a duration of 10 days or more due to a disaster filed for bankruptcy within one year. In light of these sobering figures, having a robust backup strategy, such as disk imaging, becomes paramount to shield data from the pervasive threats that could otherwise lead to significant business disruptions.
 
 ---
 
-A mapped drive is a shortcut to a drive that's located on a different computer. The shortcut on your computer looks like a local hard drive (like the C drive) with its own letter assigned to it and it opens as if it were, but all the files in the mapped drive are actually physically stored on another computer.
 
+A mapped drive serves as a convenient shortcut to a drive situated on a distinct computer. This shortcut, represented on your computer, mimics the appearance of a local hard drive—such as the C drive—complete with its designated letter assignment. Upon opening, the mapped drive functions seamlessly, providing access to files; however, it's important to note that all the files within the mapped drive are physically stored on a separate computer. This configuration enhances accessibility by presenting remote files in a familiar and navigable format, akin to files stored on the local machine.
 
 • network management, protocol and IP (internet protocol) address management.
 
-The most common IT system threats are viruses, malware, spyware, phishing, identity theft, denial of service attacks, and data theft. and by implementing the security measures mentioned above, you can protect your system from these threats. however some of these measures may be more effective than others, for example, a firewall is more effective than antivirus software, as it can block malicious traffic from entering your system, whereas antivirus software can only detect and remove malicious software that has already entered your system, but they compliment each other very well as if a malicious software does enter your system, the antivirus software can detect and remove it, and the firewall can prevent it from communicating with the attacker.
+The most prevalent threats to IT systems encompass viruses, malware, spyware, phishing, identity theft, denial-of-service attacks, and data theft. Mitigating these risks necessitates the implementation of robust security measures. While each measure contributes to overall system protection, their effectiveness can vary.
 
-## Planning and preparation activities:
+For instance, a firewall emerges as a highly effective security measure, surpassing antivirus software in certain aspects. A firewall's capability to block malicious traffic at the system's entry point distinguishes it as a proactive deterrent. In contrast, antivirus software is reactive, detecting and removing malicious software only after it has infiltrated the system. Despite this distinction, these security measures synergize effectively. In the event that malicious software breaches the system, antivirus software intervenes by detecting and removing it, while the firewall prevents the compromised system from communicating with potential attackers.
 
-• contingency planning to deal with major problems, e.g. a major virus infection or security
-breach, server hardware failure, network (local area network (LAN) and wide area network
-WAN)) failure, power outages, disasters, e.g. flood, fire
+In summary, a strategic combination of security measures, acknowledging their varying strengths and roles, is crucial for comprehensive protection against a spectrum of IT threats.
 
-• strategic long-term planning of hardware and software developments, e.g. operating
-system upgrades, server hardware updating or expansion
+## Planning and Preparation Activities:
 
-• formulating and updating a network code of practice
+1. **Contingency Planning:**
+   - Develop comprehensive contingency plans to address significant challenges, such as major virus infections, security breaches, server hardware failures, network (LAN and WAN) outages, power disruptions, and catastrophic events like floods or fires.
 
-• supervision and management of network staff
+2. **Strategic Long-Term Planning:**
+   - Engage in strategic, forward-looking planning for hardware and software advancements, including considerations for operating system upgrades and the updating or expansion of server hardware.
 
-• advising senior management
+3. **Network Code of Practice:**
+   - Formulate and regularly update a robust network code of practice that establishes guidelines and protocols for efficient and secure network operations.
 
-• legal and ethical considerations applicable to the 
-equivalent legislation in England,
-Wales and Northern Ireland, e.g. copyright, data protection.
+4. **Supervision and Management:**
+   - Provide effective supervision and management of network staff, ensuring a cohesive team approach and optimal performance in day-to-day operations.
 
-# P2. The tools and systems that can be used to assist with IT system management and support activities. 
+5. **Advisory Role:**
+   - Offer expert advice to senior management, providing insights and recommendations on network-related matters to facilitate informed decision-making.
 
-## System and network management tools
-• The variety of systems to be managed:
+6. **Legal and Ethical Considerations:**
+   - Stay abreast of legal and ethical considerations relevant to the equivalent legislation in England, Wales, and Northern Ireland. Address issues such as copyright and data protection to ensure compliance with applicable laws.
 
-    o servers and virtual PCs
+# P2. Tools and Systems for IT System Management and Support
 
-    o cloud storage
+## System and Network Management Tools
 
-    o mobile devices
+- **Variety of Systems to be Managed:**
+  - Servers and virtual PCs
+  - Cloud storage
+  - Mobile devices
+  - Laptops
+  - Desktops
+  - Bring Your Own Device (BYOD)
 
-    o laptops
+- **Tools for Day-to-Day System Management:**
+  - Performance monitoring and management tools
+  - Provision of user desktop computing, including server virtualization with thin client computing and web-based applications
+  - Tools for creating and remotely deploying desktop disk images
+  - Asset management, including software licenses
+  - Remote desktop access and control
 
-    o desktops
+### Why Use These Tools?
 
-    o bring your own device (BYOD).
+These tools are chosen for their effectiveness in performing specific tasks:
 
+- **Performance Monitoring and Management Tools:**
+  - *Purpose:* Monitor system performance.
+  - *Effectiveness:* Enables the identification and resolution of performance issues.
 
-• Tools that a system manger can use to support the day-to-day running of the system:
+- **Provision of User Desktop Computing:**
+  - *Purpose:* Support user desktop computing through various means.
+  - *Effectiveness:* Facilitates server virtualization with thin client computing and web-based applications for efficient desktop access.
 
-    o performance monitoring and management tools
+- **Tools for Creating and Remotely Deploying Desktop Disk Images:**
+  - *Purpose:* Streamline desktop deployment.
+  - *Effectiveness:* Simplifies the process of creating and deploying disk images for consistent system setups.
 
-    o provision of user desktop computing by various means, including server virtualisation with thin client computing and web-based applications
+- **Asset Management, Including Software Licenses:**
+  - *Purpose:* Manage and track system assets, including software licenses.
+  - *Effectiveness:* Ensures compliance and optimization of software resources.
 
-    o tools used to create and remotely deploy desktop disk images
+- **Remote Desktop Access and Control:**
+  - *Purpose:* Enable remote troubleshooting and control.
+  - *Effectiveness:* Saves time and resources by allowing system managers to address issues without physically being present.
 
-    o asset management, including software licenses
+In essence, the selection of these tools is driven by their efficiency and utility in addressing specific aspects of IT system management and support. They empower system managers to proactively monitor, troubleshoot, and optimize system performance while maximizing operational efficiency and resource utilization.
 
-    o remote desktop access and control.
+### Remote Desktop Software:
 
-Why use these tools specifically? well thats because they are the most effective tools for the job, for example, performance monitoring and management tools are used to monitor the performance of the system, and if the system is performing poorly, the system manager can use these tools to identify the cause of the problem and fix it, and remote desktop access and control tools are used to remotely access and control a computer, which is useful for system managers as they can use these tools to remotely access and control a computer to fix a problem without having to physically go to the computer, which saves time and money.
+- **VNC Software Options:**
+  - Radmin
+  - RealVNC
+  - Mocha
+  - Remote Desktop
 
-VNC software (Radmin, real, mocha, remote desktop)​
+**Best Choice:** Radmin  
+   - *Rationale:* Radmin stands out as the most secure, reliable, and user-friendly remote desktop software. It offers exceptional speed, numerous features (file transfer, text and voice chat, remote screen sharing), and robust security features, including 256-bit AES encryption.
 
-I believe the best choice to be Radmin, as it is the most secure and reliable remote desktop software, and it is also very easy to use, and it is also very fast, and it also has a lot of features, such as file transfer, text and voice chat, and remote screen sharing, and it also has a lot of security features, such as 256-bit AES encryption, making this in my opinion the best choice for remote desktop software.
+### Network Monitoring Software:
 
-Network monitoring software (monitor traffic, IP address management, back-up – restore, network mapping, security)​
+- **Features to Consider:**
+  - Monitor traffic
+  - IP address management
+  - Back-up and restore capabilities
+  - Network mapping
+  - Security features
 
-Fault log database and report forms.​
+**Fault Log Database and Report Forms:**
+  - *Best Choice:* [Not specified]
 
-Windows trouble-shooter (restoro, system mechanic – fix damaged registry’s, dll, defrag, chk/scandisk, removing viruses) ​
+### Windows Troubleshooter:
 
-I believe the best choice to be restoro, as it is the most reliable and effective software for fixing damaged registry's, dll, defrag, chk/scandisk, and removing viruses, and it is also very easy to use, and it is also very fast, and it also has a lot of features, such as file transfer, text and voice chat, and remote screen sharing, and it also has a lot of security features, such as 256-bit AES encryption, making this in my opinion the best choice.
+- **Troubleshooting Software Options:**
+  - Restoro
+  - System Mechanic
 
-DISM, SFC
-
-## The systems used to manage user support requests:
-• support request reporting systems, e.g. telephone helpdesk and web-based
-reporting tools
-
-• user support request database, allocation of requests to support technicians,
-escalation of unresolved issues
-
-• solution knowledge base and its use to support technicians
-
-• analysis of support request data to identify issues, e.g. training needs, problem software
-and hardware, scheduling of resources (time of day/week when most problems occur),
-staffing issues.
+**Best Choice:** Restoro  
+   - *Rationale:* Restoro is identified as the most reliable and effective software for repairing damaged registries, DLL files, defragmentation, CHK/Scandisk, and virus removal. Its ease of use, speed, and additional features make
 
 **Sourced by: "Pearson BTEC Level 3 National Extended Diploma in Computing"**
 **Sourced by: Shaun Strachan's PowerPoint**
